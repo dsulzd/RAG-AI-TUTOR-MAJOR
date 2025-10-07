@@ -1,0 +1,35 @@
+# Flask and Web Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+
+# Database
+psycopg2-binary==2.9.9
+pgvector==0.2.4
+
+# LangChain and RAG
+langchain==0.1.0
+langchain-community==0.0.10
+
+# Machine Learning and NLP
+sentence-transformers==2.2.2
+transformers==4.36.0
+numpy==1.24.3
+
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+
+# LLM API
+groq==0.4.1
+
+# Utilities
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+
+# Security
+secrets
+
+
+# Development
+gunicorn==21.2.0
